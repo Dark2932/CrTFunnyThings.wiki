@@ -1,4 +1,4 @@
-# **Spawning specific item at player's feet when player is afk.**
+# **Spawning specific item continuous at player's feet when player is afk.**
 
 _**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/AFK_Place.zs)**_
 
