@@ -6,15 +6,17 @@ _**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/mai
 
 > **Binding the block**
 
-Format ( **_global fucntion_** ):
+Format :
+* `AFKPlace` - Global fucntion.
+* `makeProduct` - Name of this method.
 * `IBlock block` - A block in the world.
 * `Double second` - The seconds of spawning an item.
 
-`AFKPlace(IBlock block, Double second);`
+`AFKPlace.makeProduct(IBlock block, Double second);`
 
-Example:
+Example :
 
-`AFKPlace(<minecraft:lapis_block>.asBlock(), 10);`
+`AFKPlace.makeProduct(<minecraft:lapis_block>.asBlock(), 10);`
 
 It will spawn an item every 10 seconds.
 
