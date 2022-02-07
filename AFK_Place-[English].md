@@ -9,7 +9,7 @@ _**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/mai
 Format :
 * `AFKPlace` - Global fucntion.
 * `makeProduct` - Name of this method.
-* `IBlock block` - A block in the world.
+* `IBlock block` - All blocks which are same as this block in the world.
 * `Double second` - The seconds of spawning an item.
 
 `AFKPlace.makeProduct(IBlock block, Double second);`
@@ -18,7 +18,7 @@ Example :
 
 `AFKPlace.makeProduct(<minecraft:lapis_block>.asBlock(), 10);`
 
-It will spawn an item every 10 seconds.
+It will spawn an item on the lapis block every 10 seconds.
 
 ***
 
@@ -32,4 +32,4 @@ If you want to close, just do same actions.
 
 ***
 
-# **_Enjoy it_**!
+# **_Enjoy it !_**
