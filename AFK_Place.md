@@ -1,6 +1,10 @@
 # **Spawning specific item at player's feet when player is afk.**
 
-## Binding the block
+_**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/AFK_Place.zs)**_
+
+***
+
+> **Binding the block**
 
 Format ( **_global fucntion_** ):
 * `IBlock block` - A block in the world.
@@ -14,11 +18,16 @@ Example:
 
 It will spawn an item every 10 seconds.
 
-## Spawning the item
+***
+
+> **Spawning the item**
+
 You first should take the item which you want to spawn, then press `shift + right-click` to bind it.
 
 If you want to start spawning, you can use flint to do that (Also need to press `shift + right-click`).
 
 If you want to close, just do same actions.
+
+***
 
 # **_Enjoy it_**!
