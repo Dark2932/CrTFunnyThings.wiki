@@ -24,7 +24,7 @@ It will spawn an item every 10 seconds.
 
 > **Spawning the item**
 
-Holding the item which you want to spawn, then press `shift + right-click` to bind it.
+Holding the item which you want to spawn, then facing the block and press `shift + right-click` to bind it.
 
 If you want to start spawning, you can use flint to do that (Also need to press `shift + right-click`).
 
