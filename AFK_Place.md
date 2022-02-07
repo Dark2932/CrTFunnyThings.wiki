@@ -1,3 +1,24 @@
-## **It can spawn specific item at player's feet when player is afk.**
+# **It can spawn specific item at player's feet when player is afk.**
 
-AFKPlace
+## Binding the block
+
+Format ( **_global fucntion_** ):
+* `IBlock block` - A block in the world.
+* `Double second` - The seconds of spawning an item.
+
+`AFKPlace(IBlock block, Double second);`
+
+Example:
+
+`AFKPlace(<minecraft:lapis_block>.asBlock(), 10);`
+
+It will spawn an item every 10 seconds.
+
+## Spawning the item
+You first should take the item which you want to spawn, then press `shift + right-click` to bind it.
+
+If you want to start spawning, you can use flint to do that (Also need to press `shift + right-click`).
+
+If you want to close, just do same actions.
+
+# **_Enjoy it_**!
