@@ -32,6 +32,8 @@ If you want to start spawning, you can use flint to do that (Also need to press 
 
 If you want to close, just do same actions.
 
+Only the player in creative mode can control it.
+
 ***
 
 # **_Enjoy it !_**
