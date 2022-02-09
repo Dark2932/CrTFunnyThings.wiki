@@ -7,7 +7,7 @@ _**[如何实现的 ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTF
 > **绑定方块**
 
 格式 :
-* `AFKAutoSpawnItem` - 全局函数。
+* `AFKAutoSpawnItem` - 全局函数 (zenClass)。
 * `makeProduct` - 此方法的名称。
 * `IBlock block` - 世界中所有与该方块相同的方块 (玩家脚下的方块)。
 * `double seconds` - 生成一个物品需要的时间 (以秒为单位)。
@@ -19,6 +19,8 @@ _**[如何实现的 ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTF
 `AFKAutoSpawnItem.makeProduct(<minecraft:lapis_block>.asBlock(), 10);`
 
 每十秒在青金石块上生成一个物品。
+
+此功能只是将该方块设定为可刷新物品的方块，并不能控制所刷物品！
 
 ***
 
@@ -33,6 +35,8 @@ _**[如何实现的 ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTF
 同理，关闭生成只需要重复上述步骤即可。
 
 开关只有创造模式的玩家(即OP)才可以控制。
+
+记住，玩家必须站在方块上或贴着方块，远离方块将不能生成物品！
 
 ***
 
