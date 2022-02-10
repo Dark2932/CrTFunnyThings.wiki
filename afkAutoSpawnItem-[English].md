@@ -1,6 +1,6 @@
 # **Spawning specific item continuous on the block when there is a player.**
 
-_**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/AFK_Place.zs)**_
+_**[How is it implemented ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/afkAutoSpawnItem.zs)**_
 
 ***
 
