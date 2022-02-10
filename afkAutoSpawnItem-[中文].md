@@ -1,6 +1,6 @@
 # **当玩家站在方块上时，在此方块上持续生成特定物品**
 
-_**[如何实现的 ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/AFK_Place.zs)**_
+_**[如何实现的 ?](https://github.com/Dark2932/CrTFunnyThings/blob/main/CrTFunnyThings/main/afkAutoSpawnItem.zs)**_
 
 ***
 
